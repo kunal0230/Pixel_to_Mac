@@ -1,0 +1,29 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+*.swp
+
+# Swift / macOS build artifacts
+macos/.build/
+macos/build/
+macos/.swiftpm/
+*.app/
+*.dSYM/
+
+# Android / Gradle build artifacts
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+android/.idea/
+*.iml
+*.apk
+*.aab
+*.keystore
+*.jks
+captures/
+
+# Logs & temporary files
+*.log
+.vscode/
